@@ -142,7 +142,7 @@ public class ue_esmini_featureRuntime : ModuleRules
     }
 
 
-    private static void CopyDirectoryIfMissing(
+    private void CopyDirectoryIfMissing(
         string SourceDir,
         string DestinationDir)
     {
@@ -192,6 +192,7 @@ public class ue_esmini_featureRuntime : ModuleRules
                     false
                 );
             }
+            RuntimeDependencies.Add(DestinationFile, StagedFileType.NonUFS);
         }
     }
 
