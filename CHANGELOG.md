@@ -1,6 +1,12 @@
 # Changelog
 
-## [Unreleased]
+## 2.0.1
+
+### Fixed
+
+- Shipping dependencies
+
+## 2.0
 
 ### Added
 
